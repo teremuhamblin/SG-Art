@@ -45,7 +45,7 @@
 | 3 | [Stack](#-stack) | Technologies et moteurs de rendu |
 | 4 | [Démarrage rapide](#-démarrage-rapide) | Installation locale en 3 commandes |
 | 5 | [Utilisation](#-utilisation) | Parcours dans l'atelier |
-| 6 | [Architecture](#-architecture) | Arborescence et flux (Mermaid) |
+| 6 | [Architecture](#-architecture) | Arborescence et flux (schémas) |
 | 7 | [Sécurité](#-sécurité) | Modèle de menace et durcissement |
 | 8 | [Déploiement](#-déploiement) | Pipeline GitHub Pages |
 | 9 | [Archive ZIP](#-créer-larchive-zip) | Export local du dépôt |
@@ -73,27 +73,20 @@ Le projet est un site statique en **HTML, CSS et JavaScript** : aucune installat
 
 ### Vue d'ensemble
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#ede9fe','primaryBorderColor':'#8b5cf6','primaryTextColor':'#1e1b4b','lineColor':'#7c3aed','fontFamily':'Inter, Segoe UI, sans-serif'}}}%%
-mindmap
-  root((SG@Art))
-    Portfolio
-      Accueil
-      Parcours
-      Collection
-      Contact
-    Atelier
-      Graine
-      Type de nœud
-      Densité
-      Estimation de corde
-    Rendu
-      WebGPU
-      WebGL2
-      Canvas 2D
-    Exports
-      SVG
-      JSON
+```text
+                            ╔═══════════╗
+                            ║  SG@Art   ║
+                            ╚═════╤═════╝
+        ┌──────────────┬──────────┴──────────┬──────────────┐
+        │              │                     │              │
+  ┌─────┴─────┐  ┌─────┴─────┐         ┌─────┴─────┐  ┌─────┴─────┐
+  │ Portfolio │  │  Atelier  │         │   Rendu   │  │  Exports  │
+  └─────┬─────┘  └─────┬─────┘         └─────┬─────┘  └─────┬─────┘
+        │              │                     │              │
+   ◦ Accueil      ◦ Graine               ◦ WebGPU        ◦ SVG
+   ◦ Parcours     ◦ Type de nœud         ◦ WebGL2        ◦ JSON
+   ◦ Collection   ◦ Densité              ◦ Canvas 2D
+   ◦ Contact      ◦ Estimation de corde
 ```
 
 ---
@@ -147,19 +140,23 @@ npx serve .
 
 ### Cascade de rendu
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#ede9fe','primaryBorderColor':'#8b5cf6','lineColor':'#7c3aed'}}}%%
-flowchart LR
-    A([Chargement]) --> B{WebGPU ?}
-    B -- Oui --> G[Rendu WebGPU]
-    B -- Non --> C{WebGL2 ?}
-    C -- Oui --> H[Rendu WebGL2]
-    C -- Non --> D[Rendu Canvas 2D]
-    G --> Z([Aperçu affiché])
-    H --> Z
-    D --> Z
-    classDef ok fill:#dcfce7,stroke:#16a34a,color:#14532d;
-    class G,H,D ok;
+```text
+   ( Chargement )
+         │
+         ▼
+   ┌───────────────┐   oui   ┌─────────────────┐
+   │ WebGPU dispo ?├────────►│  Rendu WebGPU   ├──────┐
+   └───────┬───────┘         └─────────────────┘      │
+           │ non                                      │
+           ▼                                          │
+   ┌───────────────┐   oui   ┌─────────────────┐      │
+   │ WebGL2 dispo ?├────────►│  Rendu WebGL2   ├──────┤
+   └───────┬───────┘         └─────────────────┘      │
+           │ non                                      ▼
+           ▼                                   ╔═════════════╗
+   ┌─────────────────┐                         ║   Aperçu    ║
+   │ Rendu Canvas 2D ├────────────────────────►║   affiché   ║
+   └─────────────────┘                         ╚═════════════╝
 ```
 
 ---
@@ -176,22 +173,23 @@ flowchart LR
 
 Le bouton de vérification **WebXR** indique seulement si le navigateur déclare prendre en charge l'API ; il ne démarre aucune session immersive.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#ede9fe','primaryBorderColor':'#8b5cf6','lineColor':'#7c3aed','actorBkg':'#ede9fe','actorBorder':'#8b5cf6'}}}%%
-sequenceDiagram
-    autonumber
-    actor U as Utilisateur
-    participant UI as Interface (index.html)
-    participant JS as script.js
-    participant R as Moteur de rendu
-    U->>UI: Ouvre l'Atelier
-    U->>UI: Graine, nœud, densité
-    UI->>JS: Paramètres validés
-    JS->>R: Génération du motif
-    R-->>UI: Aperçu + estimation
-    U->>UI: Clique sur Exporter
-    JS-->>U: Fichier SVG / JSON (local)
-    Note over U,R: Aucune donnée n'est envoyée à un serveur
+```text
+  Utilisateur          Interface           script.js         Moteur de rendu
+      │                    │                   │                    │
+      │ ① Ouvre l'Atelier  │                   │                    │
+      ├───────────────────►│                   │                    │
+      │ ② Graine, nœud,    │                   │                    │
+      │    densité         │ ③ Paramètres      │                    │
+      ├───────────────────►├──────────────────►│ ④ Génération       │
+      │                    │                   ├───────────────────►│
+      │                    │ ⑤ Aperçu + estimation                  │
+      │◄───────────────────┼◄──────────────────┼────────────────────┤
+      │ ⑥ Clique sur       │                   │                    │
+      │    Exporter        ├──────────────────►│                    │
+      │ ⑦ Fichier SVG / JSON (local)           │                    │
+      │◄───────────────────┴───────────────────┤                    │
+      │                                                             │
+  ────┴─────  Aucune donnée n'est envoyée à un serveur  ────────────┴────
 ```
 
 ---
@@ -213,28 +211,31 @@ SG-Art/
 
 `script.js` initialise la navigation et l'atelier après le chargement du DOM, génère l'aperçu à partir des paramètres, puis sélectionne le moteur de rendu disponible. Les exports sont produits dans le navigateur, **sans téléversement**.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#ede9fe','primaryBorderColor':'#8b5cf6','lineColor':'#7c3aed'}}}%%
-flowchart TB
-    subgraph Client["🌐 Navigateur (100% côté client)"]
-        HTML[index.html] --> JS[script.js]
-        CSS[style.css] --> HTML
-        IMG[images/] --> HTML
-        JS --> NAV[Navigation]
-        JS --> LAB[Atelier paramétrique]
-        LAB --> RND[Rendu WebGPU / WebGL2 / Canvas]
-        LAB --> EXP[Exports SVG · JSON]
-        JS --> MAIL[mailto: client mail local]
-    end
-    subgraph Repo["📦 Dépôt GitHub"]
-        DOCS[docs/]
-        GH[.github/]
-        SCR[scripts/create-archive.py]
-    end
-    Repo -. CI/CD .-> Pages[(GitHub Pages)]
-    Pages --> Client
-    style Client fill:#faf5ff,stroke:#8b5cf6
-    style Repo fill:#f0f9ff,stroke:#0ea5e9
+```text
+┌─ DÉPÔT GITHUB ─────────────────┐
+│  docs/    .github/    scripts/ │
+└───────────────┬────────────────┘
+                │  CI / CD
+                ▼
+        ╔═══════════════╗
+        ║ GitHub Pages  ║
+        ╚═══════╤═══════╝
+                │
+                ▼
+┌─ NAVIGATEUR · 100% côté client ────────────────────────────┐
+│                                                             │
+│   style.css ───┐                                            │
+│   images/ ─────┼──► index.html ──► script.js                │
+│                                       │                     │
+│                 ┌───────────────┬─────┴───────┐             │
+│                 ▼               ▼             ▼             │
+│            Navigation    Atelier param.   mailto:           │
+│                          │          │    (client mail)      │
+│                          ▼          ▼                       │
+│                   Rendu WebGPU /   Exports                  │
+│                   WebGL2 / Canvas  SVG · JSON               │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
 ```
 
 **Documentation complémentaire :** [`docs/README.md`](./docs/README.md) · [`docs/usage.md`](./docs/usage.md) · [`docs/structure.md`](./docs/structure.md) · [`docs/CHANGELOG.md`](./docs/CHANGELOG.md)
@@ -294,23 +295,14 @@ permissions:
 
 ### Modèle de menace simplifié
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#fef2f2','primaryBorderColor':'#ef4444','lineColor':'#7c3aed'}}}%%
-flowchart LR
-    T1[/Injection XSS/] --> C1[CSP + textContent]
-    T2[/Dépendance compromise/] --> C2[Zéro dépendance + SHA épinglés]
-    T3[/Fuite de données/] --> C3[Exports locaux, pas de backend]
-    T4[/Tabnabbing/] --> C4[rel=noopener noreferrer]
-    T5[/Workflow détourné/] --> C5[Permissions minimales]
-    C1 --> OK([Surface réduite])
-    C2 --> OK
-    C3 --> OK
-    C4 --> OK
-    C5 --> OK
-    classDef threat fill:#fee2e2,stroke:#ef4444,color:#7f1d1d;
-    classDef ctrl fill:#dcfce7,stroke:#16a34a,color:#14532d;
-    class T1,T2,T3,T4,T5 threat;
-    class C1,C2,C3,C4,C5 ctrl;
+```text
+  MENACE                          CONTRE-MESURE
+  ──────                          ─────────────
+  ⚠ Injection XSS            ──►  🛡 CSP + textContent ─────────┐
+  ⚠ Dépendance compromise    ──►  🛡 Zéro dépendance + SHA ─────┤
+  ⚠ Fuite de données         ──►  🛡 Exports locaux, no backend ┼──► ✔ Surface réduite
+  ⚠ Tabnabbing               ──►  🛡 rel="noopener noreferrer" ─┤
+  ⚠ Workflow détourné        ──►  🛡 Permissions minimales ─────┘
 ```
 
 **Signaler une vulnérabilité :** suivez [`.github/SECURITY.md`](./.github/SECURITY.md). N'ouvrez pas d'issue publique pour une faille.
@@ -321,16 +313,13 @@ flowchart LR
 
 Le site est publié via **GitHub Pages** par le workflow [`deploy-pages.yml`](https://github.com/teremuhamblin/SG-Art/actions/workflows/deploy-pages.yml).
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#ede9fe','primaryBorderColor':'#8b5cf6','lineColor':'#7c3aed'}}}%%
-gitGraph
-    commit id: "feat: atelier"
-    branch feature
-    commit id: "fix: export SVG"
-    checkout main
-    merge feature id: "PR validée"
-    commit id: "release v1.3.0" tag: "v1.3.0"
-    commit id: "deploy Pages"
+```text
+  main     ●────────●──────────────●────────────●
+           feat:    │              ▲ merge      │ release        │ deploy
+           atelier  │              │ PR validée │ v1.3.0 🏷      ▼
+                    ▼              │            ▼            GitHub Pages
+  feature           ●──────────────┘     (tag v1.3.0)
+                    fix: export SVG
 ```
 
 ---
