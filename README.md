@@ -8,14 +8,27 @@
 
 **Version stable `v1.3.0`**
 
-[![Déploiement GitHub Pages](https://github.com/teremuhamblin/SG-Art/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/teremuhamblin/SG-Art/actions/workflows/deploy-pages.yml)
+---
+
+[![Déploiement GitHub Pages](https://github.com/teremuhamblin/SG-Art/actions/workflows/deploy-pages.yml/badge.svg?style=for-the-badge)](https://github.com/teremuhamblin/SG-Art/actions/workflows/deploy-pages.yml)
+
+---
+
 [![Version](https://img.shields.io/badge/version-1.3.0-8b5cf6?style=for-the-badge)](https://github.com/teremuhamblin/SG-Art/releases)
-[![Statut](https://img.shields.io/badge/statut-stable-22c55e?style=for-the-badge)](#-limites-connues)
+[![Statut](https://img.shields.io/badge/statut-stable-8b5cf6?style=for-the-badge)](#-limites-connues)
+
+---
+
 [![HTML](https://img.shields.io/badge/HTML-5-8b5cf6?style=for-the-badge&logo=html5&logoColor=white)](#-stack)
 [![CSS](https://img.shields.io/badge/CSS-Responsive-8b5cf6?style=for-the-badge&logo=css3&logoColor=white)](#-stack)
-[![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-8b5cf6?style=for-the-badge&logo=javascript&logoColor=111)](#-stack)
-[![Sécurité](https://img.shields.io/badge/sécurité-politique_active-0ea5e9?style=for-the-badge)](./.github/SECURITY.md)
+[![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-8b5cf6?style=for-the-badge&logo=javascript&logoColor=white)](#-stack)
+
+---
+
+[![Sécurité](https://img.shields.io/badge/s%C3%A9curit%C3%A9-politique_active-8b5cf6?style=for-the-badge)](./.github/SECURITY.md)
 [![Licence](https://img.shields.io/badge/licence-voir_LICENSE-8b5cf6?style=for-the-badge)](./LICENSE)
+
+---
 
 **Site statique · Zéro dépendance · Zéro backend · Exports 100 % locaux**
 
