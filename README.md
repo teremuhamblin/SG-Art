@@ -14,8 +14,8 @@
 
 ---
 
-[![Version](https://img.shields.io/badge/version-1.3.0-8b5cf6?style=for-the-badge)](https://github.com/teremuhamblin/SG-Art/releases)
-[![Statut](https://img.shields.io/badge/statut-stable-8b5cf6?style=for-the-badge)](#-limites-connues)
+[![Version](https://img.shields.io/badge/version-1.3.0-000000?style=for-the-badge)](https://github.com/teremuhamblin/SG-Art/releases)
+[![Statut](https://img.shields.io/badge/statut-stable-000000?style=for-the-badge)](#-limites-connues)
 
 ---
 
