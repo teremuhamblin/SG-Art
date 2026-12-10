@@ -8,11 +8,17 @@
 
 **Version stable `v1.4.0`**
 
-[![Version](https://img.shields.io/badge/version-1.4.0-8b5cf6?style=for-the-badge)](https://github.com/teremuhamblin/SG-Art/releases)
+[![Version](https://img.shields.io/badge/version-1.4.0-15803d?style=for-the-badge)](https://github.com/teremuhamblin/SG-Art/releases)
 [![Statut](https://img.shields.io/badge/statut-stable-15803d?style=for-the-badge)](#-périmètre-et-limites)
+
+
+---
+
 [![HTML](https://img.shields.io/badge/HTML-5-8b5cf6?style=for-the-badge&logo=html5&logoColor=white)](#-technologies)
 [![CSS](https://img.shields.io/badge/CSS-responsive-8b5cf6?style=for-the-badge&logo=css3&logoColor=white)](#-technologies)
 [![JavaScript](https://img.shields.io/badge/JavaScript-natif-8b5cf6?style=for-the-badge&logo=javascript&logoColor=white)](#-technologies)
+
+---
 
 **Site statique · Zéro dépendance · Aucun backend · Exports générés localement**
 
