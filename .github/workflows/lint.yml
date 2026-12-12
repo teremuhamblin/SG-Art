@@ -21,7 +21,7 @@ jobs:
           fetch-depth: 0
 
       - name: Exécution de Super-Linter
-        uses: super-linter/super-linter@v7
+        uses: super-linter/super-linter@v9
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           VALIDATE_HTML: true
