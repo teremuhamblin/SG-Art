@@ -23,7 +23,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Configuration de GitHub Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Upload de l'artefact du site
         uses: actions/upload-pages-artifact@v3
