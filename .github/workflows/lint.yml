@@ -26,7 +26,4 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           VALIDATE_HTML: false  # déjà couvert par htmlhint dans ci.yml
           VALIDATE_CSS: false  # règles stylistiques non adaptées au site
-          VALIDATE_JAVASCRIPT_ES: true
-          VALIDATE_JSON: true
           VALIDATE_MARKDOWN: false  # style éditorial libre
-          VALIDATE_YAML: true
