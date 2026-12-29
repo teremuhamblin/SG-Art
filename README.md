@@ -1,8 +1,9 @@
+[![Déploiement GitHub Pages](https://github.com/teremuhamblin/SG-Art/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/teremuhamblin/SG-Art/actions/workflows/deploy-pages.yml)
+[![CI](https://github.com/teremuhamblin/SG-Art/actions/workflows/ci.yml/badge.svg)](https://github.com/teremuhamblin/SG-Art/actions/workflows/ci.yml)
+
 <a id="top"></a>
 
 <div align="center">
-
-[![CI](https://github.com/teremuhamblin/SG-Art/actions/workflows/ci.yml/badge.svg)](https://github.com/teremuhamblin/SG-Art/actions/workflows/ci.yml)
 
 # 🧶 SG@Art
 
