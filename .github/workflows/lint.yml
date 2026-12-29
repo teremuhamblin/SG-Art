@@ -24,9 +24,9 @@ jobs:
         uses: super-linter/super-linter@v7
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          VALIDATE_HTML: true
-          VALIDATE_CSS: true
+          VALIDATE_HTML: false  # déjà couvert par htmlhint dans ci.yml
+          VALIDATE_CSS: false  # règles stylistiques non adaptées au site
           VALIDATE_JAVASCRIPT_ES: true
           VALIDATE_JSON: true
-          VALIDATE_MARKDOWN: true
+          VALIDATE_MARKDOWN: false  # style éditorial libre
           VALIDATE_YAML: true
