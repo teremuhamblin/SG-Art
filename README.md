@@ -1,11 +1,12 @@
-[![Déploiement GitHub Pages](https://github.com/teremuhamblin/SG-Art/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/teremuhamblin/SG-Art/actions/workflows/deploy-pages.yml)
-[![CI](https://github.com/teremuhamblin/SG-Art/actions/workflows/ci.yml/badge.svg)](https://github.com/teremuhamblin/SG-Art/actions/workflows/ci.yml)
-
+###### README.md >> markdown
 <a id="top"></a>
 
 <div align="center">
 
 # 🧶 SG@Art
+[![Super-Linter (qualité du code)](https://github.com/teremuhamblin/SG-Art/actions/workflows/lint.yml/badge.svg)](https://github.com/teremuhamblin/SG-Art/actions/workflows/lint.yml)
+[![Déploiement GitHub Pages](https://github.com/teremuhamblin/SG-Art/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/teremuhamblin/SG-Art/actions/workflows/deploy-pages.yml)
+[![CI](https://github.com/teremuhamblin/SG-Art/actions/workflows/ci.yml/badge.svg)](https://github.com/teremuhamblin/SG-Art/actions/workflows/ci.yml)
 
 ### Portfolio créatif & atelier paramétrique de macramé
 
