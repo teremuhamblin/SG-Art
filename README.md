@@ -2,6 +2,8 @@
 
 <div align="center">
 
+[![CI](https://github.com/teremuhamblin/SG-Art/actions/workflows/ci.yml/badge.svg)](https://github.com/teremuhamblin/SG-Art/actions/workflows/ci.yml)
+
 # 🧶 SG@Art
 
 ### Portfolio créatif & atelier paramétrique de macramé
