@@ -6,9 +6,9 @@
 
 ### Historique des versions
 
-**Édition `v1.4.0` · Stable**
+**Édition `v1.4.1` · Stable**
 
-[![Version](https://img.shields.io/badge/version-1.4.0-8b5cf6?style=for-the-badge)](https://github.com/teremuhamblin/SG-Art/releases)
+[![Version](https://img.shields.io/badge/version-1.4.1-8b5cf6?style=for-the-badge)](https://github.com/teremuhamblin/SG-Art/releases)
 [![Format](https://img.shields.io/badge/format-Keep_a_Changelog-8b5cf6?style=for-the-badge)](https://keepachangelog.com/fr/1.1.0/)
 [![Versionnage](https://img.shields.io/badge/versionnage-SemVer-8b5cf6?style=for-the-badge)](https://semver.org/lang/fr/)
 [![Retour](https://img.shields.io/badge/%E2%86%90-README_principal-8b5cf6?style=for-the-badge)](../README.md)
@@ -32,6 +32,13 @@
 | ✅ | Livré et présent dans le code |
 | ⬜ | Annoncé dans d’anciens textes, non implémenté |
 | 🔐 | Lié à la sécurité |
+
+## 🛠️ v1.4.1 — Fiabilisation (29 décembre 2026)
+
+- ⚙️ Workflows à jour : `actions/checkout@v7`, `setup-node@v6` sans cache npm (aucun `package.json`), actions Pages récentes, Ubuntu uniquement.
+- 🔗 Lien cassé corrigé dans `images/README.md`.
+- ✍️ `images/dedign-guide.md` renommé en `images/design-guide.md`.
+- 🎨 `.editorconfig` et `.gitattributes` ajoutés.
 
 ## 🚀 v1.4.0 — Stable
 
@@ -103,7 +110,7 @@ Les anciennes annonces de versions `v2.0.0` à `v10.0.0` ne font pas partie du c
 
 **SG@Art · création, motif et macramé**
 
-`v1.4.0` · Stable
+`v1.4.1` · Stable
 
 [↑ Retour en haut](#top) · [📄 README principal](../README.md)
 

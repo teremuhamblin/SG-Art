@@ -6,9 +6,9 @@
 
 ### Manifeste, identité visuelle & histoire du projet
 
-**Édition `v1.4.0` · Stable**
+**Édition `v1.4.1` · Stable**
 
-[![Version](https://img.shields.io/badge/version-1.4.0-8b5cf6?style=for-the-badge)](https://github.com/teremuhamblin/SG-Art/releases)
+[![Version](https://img.shields.io/badge/version-1.4.1-8b5cf6?style=for-the-badge)](https://github.com/teremuhamblin/SG-Art/releases)
 [![Statut](https://img.shields.io/badge/statut-stable-8b5cf6?style=for-the-badge)](#-limites)
 [![Design](https://img.shields.io/badge/design-mauve_%238b5cf6-8b5cf6?style=for-the-badge)](#-identité-visuelle)
 [![Licence](https://img.shields.io/badge/licence-voir_LICENSE-8b5cf6?style=for-the-badge)](./LICENSE)
@@ -42,7 +42,7 @@ La couleur principale est le mauve `#8b5cf6`. Les composants utilisent une palet
 | `v1.0.0` | Base HTML, CSS et JavaScript | ✅ |
 | `v1.2.0` | Atelier paramétrique et exports | ✅ |
 | `v1.3.0` | Consolidation documentaire | ✅ |
-| `v1.4.0` | Interface stable simplifiée autour de Canvas 2D | ✅ |
+| `v1.4.1` | Interface stable simplifiée autour de Canvas 2D | ✅ |
 
 Pour le détail, consultez le [`CHANGELOG`](./docs/CHANGELOG.md).
 
@@ -69,7 +69,7 @@ Pour le détail, consultez le [`CHANGELOG`](./docs/CHANGELOG.md).
 
 **SG@Art · création, motif et macramé**
 
-`v1.4.0` · Stable
+`v1.4.1` · Stable
 
 [↑ Retour en haut](#top) · [📄 Aller au README](./README.md)
 

@@ -32,7 +32,7 @@ images/
 ├── badge1.svg
 ├── badge2.svg
 ├── badge3.svg
-└── dedign-guide.md
+└── design-guide.md
 ```
 
 ## 🔧 Utilisation
@@ -40,7 +40,7 @@ images/
 Référencez les images dans `index.html` avec un chemin relatif :
 
 ```html
-<img src="./images/logo.svg" alt="Logo SG@Art" width="120" height="120" loading="lazy" decoding="async">
+<img src="./logo.svg" alt="Logo SG@Art" width="120" height="120" loading="lazy" decoding="async">
 ```
 
 ## ✅ Bonnes pratiques
@@ -58,7 +58,6 @@ Référencez les images dans `index.html` avec un chemin relatif :
 - Vérifiez les droits d’utilisation des visuels.
 
 > [!WARNING]
-> Le nom `dedign-guide.md` semble contenir une faute de frappe. Toute modification ou renommage doit être accompagné d’une mise à jour des liens.
 
 ---
 

@@ -6,9 +6,9 @@
 
 ### Portfolio créatif & atelier paramétrique de macramé
 
-**Version stable `v1.4.0`**
+**Version stable `v1.4.1`**
 
-[![Version](https://img.shields.io/badge/version-1.4.0-15803d?style=for-the-badge)](https://github.com/teremuhamblin/SG-Art/releases)
+[![Version](https://img.shields.io/badge/version-1.4.1-15803d?style=for-the-badge)](https://github.com/teremuhamblin/SG-Art/releases)
 [![Statut](https://img.shields.io/badge/statut-stable-15803d?style=for-the-badge)](#-périmètre-et-limites)
 
 
@@ -43,7 +43,7 @@
 
 **SG@Art** est un portfolio créatif consacré au macramé et un petit atelier interactif de visualisation. Dans l’atelier, choisissez une graine, un type de nœud et une densité pour générer un aperçu reproductible, puis exportez une représentation SVG ou les paramètres au format JSON.
 
-La version **1.4.0 stable** met à jour le site et sa documentation, améliore la cohérence de la navigation et des contrôles, et clarifie les limites des rendus et des estimations. Les exports sont créés dans le navigateur ; aucun service applicatif n’est requis.
+La version **1.4.1 stable** met à jour le site et sa documentation, améliore la cohérence de la navigation et des contrôles, et clarifie les limites des rendus et des estimations. Les exports sont créés dans le navigateur ; aucun service applicatif n’est requis.
 
 ## ✨ Fonctionnalités
 
@@ -130,7 +130,7 @@ Consultez le fichier [`LICENSE`](./LICENSE) pour connaître les conditions appli
 
 **SG@Art · création, motif et macramé**
 
-`v1.4.0` · Stable
+`v1.4.1` · Stable
 
 [↑ Retour en haut](#top)
 
