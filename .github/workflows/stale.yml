@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Marquer et fermer les éléments inactifs
-        uses: actions/stale@v9
+        uses: actions/stale@v11
         with:
           days-before-stale: 30
           days-before-close: 7
