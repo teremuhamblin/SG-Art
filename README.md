@@ -9,8 +9,6 @@
 
 ### Portfolio créatif & atelier paramétrique de macramé
 
-**Version stable `v1.4.1`**
-
 [![Version](https://img.shields.io/badge/version-1.4.1-15803d?style=for-the-badge)](https://github.com/teremuhamblin/SG-Art/releases)
 [![Statut](https://img.shields.io/badge/statut-stable-15803d?style=for-the-badge)](#-périmètre-et-limites)
 
