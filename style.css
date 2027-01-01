@@ -63,7 +63,7 @@
     body { padding-inline: .5rem; }
     .hero-layout { grid-template-columns: 1fr; }
     .img-wrapper { order: -1; }
-    .nav { bottom: calc(.6rem + var(--safe-bottom)); top: auto; }
+    /* Navigation mobile : voir @layer components (après .nav). */
   }
   @media (min-width: 761px) { body { padding-top: calc(5.5rem + var(--safe-top)); padding-bottom: 2rem; } }
 }
@@ -99,7 +99,7 @@
   #rope-estimate strong { color: var(--accent-light); }
   #gpu-status, #form-feedback { min-height: 1.5em; font-size: .88rem; }
   .section ul:not(.nav-list) { padding-left: 1.25rem; }
-  @media (max-width: 380px) {
+  /* Mobile : cette règle doit rester dans components, après .nav. Dans layout, le top de components gagnait sur top:auto et, combiné au bottom, étirait la nav fixe sur toute la hauteur (ovale géant). */   @media (max-width: 760px) {     .nav { top: auto; bottom: calc(.6rem + var(--safe-bottom)); }   }   @media (max-width: 380px) {
     .nav-list a { flex-direction: column; gap: 0; font-size: .63rem; }
     .btn { width: 100%; }
   }
