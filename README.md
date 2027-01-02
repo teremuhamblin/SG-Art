@@ -137,3 +137,10 @@ Consultez le fichier [`LICENSE`](./LICENSE) pour connaître les conditions appli
 [↑ Retour en haut](#top)
 
 </div>
+
+## 🖼️ Optimisation des images du portfolio
+
+- Exporter les photographies en WebP ou AVIF avec repli JPEG, à la taille d'affichage réelle plutôt qu'en pleine résolution.
+- Déclarer `width` et `height` (ou `aspect-ratio`) sur chaque image pour éviter les décalages de mise en page (CLS).
+- Charger en `loading="lazy"` les images hors écran initial, et en priorité l'image principale de la page.
+- Renseigner un texte alternatif descriptif de l'ouvrage (matière, technique, dimensions) plutôt qu'un nom de fichier.
